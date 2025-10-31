@@ -1,0 +1,74 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 17",
+      "description": "iPhone 17 is the latest smartphone from Apple with advanced features.",
+      "price": 999,
+      "rating": 4.8,
+      "thumbnail": "https://mobilexchangebd.com/storage/products/iphone-17-sage445.jpeg",
+      "category": "Electronics",
+      "long_description": "The iPhone 17 features a stunning OLED display, A17 Bionic chip for lightning-fast performance, and an improved camera system for capturing professional-quality photos and videos. With 5G connectivity, Face ID, and iOS 18, it's designed to provide an exceptional user experience. Available in multiple colors and storage options. Experience the future of smartphones with the iPhone 17."
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S24",
+      "description": "Samsung Galaxy S24 offers cutting-edge technology and a sleek design.",
+      "price": 899,
+      "rating": 4.7,
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25262622/DSC06547_alt.jpg",
+      "category": "Electronics",
+      "long_description": "The Samsung Galaxy S24 represents the pinnacle of Android smartphone technology. Featuring a dynamic AMOLED display, powerful Snapdragon processor, and advanced AI capabilities. The pro-grade camera system delivers stunning photos in any lighting condition. With Samsung DeX support, wireless charging, and enhanced security features, it's the perfect blend of productivity and innovation."
+    },
+    {
+      "id": 3,
+      "title": "Sony WH-1000XM5",
+      "description": "Sony WH-1000XM5 headphones provide exceptional sound quality and noise cancellation.",
+      "price": 349,
+      "rating": 4.9,
+      "thumbnail": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "category": "Audio",
+      "long_description": "The Sony WH-1000XM5 sets a new standard in wireless noise-cancelling headphones. With industry-leading noise cancellation, 30-hour battery life, and pristine audio quality through the advanced processor. Features include multipoint connection, adaptive sound control, and speak-to-chat technology. The lightweight design and premium build quality ensure comfort during long listening sessions."
+    },
+    {
+      "id": 4,
+      "title": "Dell XPS 13",
+      "description": "Dell XPS 13 is a high-performance laptop with a stunning display and sleek design.",
+      "price": 1199,
+      "rating": 4.6,
+      "thumbnail": "https://www.default.com.bd/image/cache/catalog/Gaject/dell-xps-13-9310-core-i5-11th-gen-512gb-ssd-13-4-full-hd-laptop-1694-500x500.jpg",
+      "category": "Computers",
+      "long_description": "The Dell XPS 13 combines premium design with powerful performance. Featuring an InfinityEdge display with minimal bezels, Intel's latest processors, and up to 16GB RAM. The carbon fiber palm rest and aluminum chassis provide durability while maintaining a lightweight profile. With Thunderbolt ports, long battery life, and Windows 11, it's perfect for professionals and power users."
+    },
+    {
+      "id": 5,
+      "title": "Apple Watch Series 9",
+      "description": "Apple Watch Series 9 offers advanced health and fitness tracking features.",
+      "price": 399,
+      "rating": 4.8,
+      "thumbnail": "https://ddfndelma2gpn.cloudfront.net/color/220/apple_watch_series_9_silver.webp",
+      "category": "Wearables",
+      "long_description": "The Apple Watch Series 9 revolutionizes personal health monitoring with advanced sensors and features. Track your fitness goals, heart rate, blood oxygen, and sleep patterns with unprecedented accuracy. The Always-On Retina display offers crystal-clear visibility, while the powerful S9 chip enables faster performance. With cellular connectivity, emergency SOS, and countless apps, it's more than just a smartwatch."
+    },
+    {
+      "id": 6,
+      "title": "Google Pixel 8",
+      "description": "Google Pixel 8 features an exceptional camera and pure Android experience.",
+      "price": 799,
+      "rating": 4.5,
+      "thumbnail": "https://mcsolution.com.bd/wp-content/uploads/2023/09/Apple-Watch-Series-9-price-in-Bangladesh-MC-Solution-BD-1200x900.webp",
+      "category": "Electronics",
+      "long_description": "The Google Pixel 8 showcases the best of Android with its pure Google experience. The advanced camera system powered by computational photography delivers stunning photos in any condition. Features include the latest Tensor processor, 5G connectivity, and adaptive battery technology. With instant security updates, Google Assistant integration, and exclusive Pixel features, it offers an unmatched Android experience."
+    },
+    {
+      "id": 7,
+      "title": "Microsoft Surface Pro 9",
+      "description": "Microsoft Surface Pro 9 is a versatile 2-in-1 laptop with a detachable keyboard.",
+      "price": 999,
+      "rating": 4.4,
+      "thumbnail": "https://techlandbd.com/cache/images/uploads/products/P0972506038/cover_cache_optimize-70.webp",
+      "category": "Computers",
+      "long_description": "The Microsoft Surface Pro 9 redefines versatility in computing. This 2-in-1 device features a stunning 13-inch PixelSense display, powerful Intel processors, and supports both tablet and laptop modes. With the Surface Pen compatibility, Windows 11 Pro, and up to 16 hours of battery life, it's perfect for creative professionals and business users. The premium build quality and versatile port selection make it a complete mobile workstation."
+    }
+  ]
+}
