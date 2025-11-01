@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "id": 1,
+      "id": "1",
       "title": "iPhone 17",
       "description": "iPhone 17 is the latest smartphone from Apple with advanced features.",
       "price": 999,
@@ -11,7 +11,7 @@
       "long_description": "The iPhone 17 features a stunning OLED display, A17 Bionic chip for lightning-fast performance, and an improved camera system for capturing professional-quality photos and videos. With 5G connectivity, Face ID, and iOS 18, it's designed to provide an exceptional user experience. Available in multiple colors and storage options. Experience the future of smartphones with the iPhone 17."
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "Samsung Galaxy S24",
       "description": "Samsung Galaxy S24 offers cutting-edge technology and a sleek design.",
       "price": 899,
@@ -21,7 +21,7 @@
       "long_description": "The Samsung Galaxy S24 represents the pinnacle of Android smartphone technology. Featuring a dynamic AMOLED display, powerful Snapdragon processor, and advanced AI capabilities. The pro-grade camera system delivers stunning photos in any lighting condition. With Samsung DeX support, wireless charging, and enhanced security features, it's the perfect blend of productivity and innovation."
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Sony WH-1000XM5",
       "description": "Sony WH-1000XM5 headphones provide exceptional sound quality and noise cancellation.",
       "price": 349,
@@ -31,7 +31,7 @@
       "long_description": "The Sony WH-1000XM5 sets a new standard in wireless noise-cancelling headphones. With industry-leading noise cancellation, 30-hour battery life, and pristine audio quality through the advanced processor. Features include multipoint connection, adaptive sound control, and speak-to-chat technology. The lightweight design and premium build quality ensure comfort during long listening sessions."
     },
     {
-      "id": 4,
+      "id": "4",
       "title": "Dell XPS 13",
       "description": "Dell XPS 13 is a high-performance laptop with a stunning display and sleek design.",
       "price": 1199,
@@ -41,7 +41,7 @@
       "long_description": "The Dell XPS 13 combines premium design with powerful performance. Featuring an InfinityEdge display with minimal bezels, Intel's latest processors, and up to 16GB RAM. The carbon fiber palm rest and aluminum chassis provide durability while maintaining a lightweight profile. With Thunderbolt ports, long battery life, and Windows 11, it's perfect for professionals and power users."
     },
     {
-      "id": 5,
+      "id": "5",
       "title": "Apple Watch Series 9",
       "description": "Apple Watch Series 9 offers advanced health and fitness tracking features.",
       "price": 399,
@@ -51,7 +51,7 @@
       "long_description": "The Apple Watch Series 9 revolutionizes personal health monitoring with advanced sensors and features. Track your fitness goals, heart rate, blood oxygen, and sleep patterns with unprecedented accuracy. The Always-On Retina display offers crystal-clear visibility, while the powerful S9 chip enables faster performance. With cellular connectivity, emergency SOS, and countless apps, it's more than just a smartwatch."
     },
     {
-      "id": 6,
+      "id": "6",
       "title": "Google Pixel 8",
       "description": "Google Pixel 8 features an exceptional camera and pure Android experience.",
       "price": 799,
@@ -61,14 +61,304 @@
       "long_description": "The Google Pixel 8 showcases the best of Android with its pure Google experience. The advanced camera system powered by computational photography delivers stunning photos in any condition. Features include the latest Tensor processor, 5G connectivity, and adaptive battery technology. With instant security updates, Google Assistant integration, and exclusive Pixel features, it offers an unmatched Android experience."
     },
     {
-      "id": 7,
-      "title": "Microsoft Surface Pro 9",
-      "description": "Microsoft Surface Pro 9 is a versatile 2-in-1 laptop with a detachable keyboard.",
-      "price": 999,
-      "rating": 4.4,
-      "thumbnail": "https://techlandbd.com/cache/images/uploads/products/P0972506038/cover_cache_optimize-70.webp",
+      "id": "7",
+      "title": "Nintendo Switch OLED",
+      "description": "The new Nintendo Switch with a vibrant 7-inch OLED screen.",
+      "price": 349,
+      "rating": 4.8,
+      "thumbnail": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_1200,h_675/v1625601735/ncom/en_US/switch/site-design-update/oled-model-promo-half-screen-handheld.jpg",
+      "category": "Gaming",
+      "long_description": "The new Nintendo Switch – OLED Model has a similar overall size to the Nintendo Switch system, but with a larger, vibrant 7-inch OLED screen with vivid colors and crisp contrast. It also features a wide adjustable stand for more comfortable viewing angles, a dock with a wired LAN port for TV mode (LAN cable sold separately), 64GB of internal storage, and enhanced audio in Handheld and Tabletop modes using the system’s speakers."
+    },
+    {
+      "id": "8",
+      "title": "Instant Pot Duo 7-in-1",
+      "description": "Multi-functional cooker that saves you time and kitchen space.",
+      "price": 89,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/712f-3-c5wL._AC_SL1500_.jpg",
+      "category": "Home & Kitchen",
+      "long_description": "The Instant Pot Duo is a 7-in-1 electric pressure cooker, slow cooker, rice cooker, steamer, sauté, yogurt maker and warmer. It's designed to make your life easier with 14 one-touch smart programs. It speeds up cooking by 2-6 times using up to 70% less energy."
+    },
+    {
+      "id": "9",
+      "title": "Kindle Paperwhite",
+      "description": "Read your favorite books on a glare-free display.",
+      "price": 139,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/61O2tN6S+ML._AC_SL1000_.jpg",
+      "category": "Electronics",
+      "long_description": "The Kindle Paperwhite is thin, lightweight, and travels easily so you can enjoy your favorite books at any time. With our signature 300 ppi glare-free Paperwhite display—now 10% brighter at its max setting—you can read in any light. And now, a single battery charge via USB-C lasts up to 10 weeks."
+    },
+    {
+      "id": "10",
+      "title": "Logitech MX Master 3S",
+      "description": "Advanced wireless mouse for creators and coders.",
+      "price": 99,
+      "rating": 4.8,
+      "thumbnail": "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-3s/gallery/mx-master-3s-mouse-top-view-graphite.png?v=1",
       "category": "Computers",
-      "long_description": "The Microsoft Surface Pro 9 redefines versatility in computing. This 2-in-1 device features a stunning 13-inch PixelSense display, powerful Intel processors, and supports both tablet and laptop modes. With the Surface Pen compatibility, Windows 11 Pro, and up to 16 hours of battery life, it's perfect for creative professionals and business users. The premium build quality and versatile port selection make it a complete mobile workstation."
+      "long_description": "MX Master 3S is our most advanced Master Series mouse yet. It’s been redesigned for ultimate comfort, performance, and flow. The quiet-click buttons deliver a satisfying tactile feel with 90% less click noise. MX Master 3S also now comes with an 8K optical sensor for next-gen responsiveness on any surface – even glass."
+    },
+    {
+      "id": "11",
+      "title": "Bose QuietComfort Earbuds II",
+      "description": "The world's best noise cancellation and aware mode.",
+      "price": 299,
+      "rating": 4.6,
+      "thumbnail": "https://assets.bose.com/content/dam/Bose_DAM/Web/consumer_electronics/global/products/headphones/qc_earbuds_ii/product_silo_images/QC-Earbuds-II-Triple-Black-Angle-90-front.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+      "category": "Audio",
+      "long_description": "These new wireless, bluetooth, noise cancelling earbuds from Bose were not designed with a one-size-fits-all approach. These next-generation wireless earbuds are engineered to fit you. They intelligently personalize the noise cancellation and sound performance to your ears, so you can enjoy the world’s best noise cancellation and uninterrupted, immersive listening wherever you are."
+    },
+    {
+      "id": "12",
+      "title": "GoPro HERO11 Black",
+      "description": "Capture your adventures in stunning 5.3K video.",
+      "price": 499,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/712p-g+30+L._AC_SL1500_.jpg",
+      "category": "Cameras",
+      "long_description": "Get incredible highlight videos sent to your phone automatically with the HERO11 Black. Its new, larger image sensor captures more of the scene with higher image quality, letting you instantly share vertical shots to social media. HyperSmooth 5.0 features AutoBoost and Horizon Lock built-in, ensuring your smoothest, most stunning shots yet."
+    },
+    {
+      "id": "13",
+      "title": "Fitbit Charge 5",
+      "description": "Advanced fitness & health tracker with built-in GPS.",
+      "price": 149,
+      "rating": 4.4,
+      "thumbnail": "https://m.media-amazon.com/images/I/71S5-a-u9LL._AC_SL1500_.jpg",
+      "category": "Wearables",
+      "long_description": "Fitbit Charge 5 + Premium connects the dots between your activity, sleep and stress so you can make the best decisions for your body, mind and health. It all starts with your 6-month Premium membership and Daily Readiness Score, which helps you optimize your workout routine."
+    },
+    {
+      "id": "14",
+      "title": "Anker Nebula Capsule",
+      "description": "A soda can-sized smart projector with a 360° speaker.",
+      "price": 299,
+      "rating": 4.5,
+      "thumbnail": "https://m.media-amazon.com/images/I/61-W540bArL._AC_SL1500_.jpg",
+      "category": "Projectors",
+      "long_description": "Nebula Capsule is a smart cinema that you can enjoy in any place. Using Android 7.1, it plays content from your favorite video streaming app or mirrors your phone’s screen to create a remarkably detailed picture up to 100 inches big. Enjoy stunning picture and sound, wherever you want."
+    },
+    {
+      "id": "15",
+      "title": "DJI Mini 3 Pro",
+      "description": "A mini-sized, mega-capable drone.",
+      "price": 759,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/61Y1t2i3J6L._AC_SL1500_.jpg",
+      "category": "Drones",
+      "long_description": "The mini-sized, mega-capable DJI Mini 3 Pro is just as powerful as it is portable. Weighing less than 249 g and with upgraded safety features, it’s not only regulation-friendly, it’s also the safest in its series. With a 1/1.3-inch sensor and top-tier features, it redefines what it means to fly Mini."
+    },
+    {
+      "id": "16",
+      "title": "Roku Streaming Stick 4K",
+      "description": "Powerful 4K streaming in a portable stick.",
+      "price": 49,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/71+LmdC-aNL._AC_SL1500_.jpg",
+      "category": "Electronics",
+      "long_description": "Roku Streaming Stick 4K is faster and more powerful than ever. The redesigned long-range Wi-Fi® receiver is super-charged with up to 2x the speed—exactly what you need for smooth streaming in spectacular 4K, Dolby Vision®, and HDR10+ picture. It's perfect for streaming on the go or at home."
+    },
+    {
+      "id": "17",
+      "title": "Ember Mug²",
+      "description": "A smart mug that keeps your drink at the perfect temperature.",
+      "price": 129,
+      "rating": 4.6,
+      "thumbnail": "https://m.media-amazon.com/images/I/61Y02F3F03L._AC_SL1500_.jpg",
+      "category": "Home & Kitchen",
+      "long_description": "Designed for home or office, the Ember Mug² does more than simply keep your coffee hot. Our smart mug allows you to set an exact drinking temperature, so your coffee is never too hot, or too cold. Ember then maintains your chosen temperature for up to 1.5 hours with the Ember Mug² 10 oz and up to 80 minutes with the Ember Mug² 14 oz - so your hot beverage stays perfect."
+    },
+    {
+      "id": "18",
+      "title": "Philips Hue Starter Kit",
+      "description": "Smart lighting for your home with endless possibilities.",
+      "price": 199,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/71Z9eJ0-aJL._AC_SL1500_.jpg",
+      "category": "Smart Home",
+      "long_description": "The Philips Hue White and color ambiance starter kit includes 4 bulbs, a bridge, and a dimmer switch. It can transform your lighting into an extraordinary experience with colored and white light. Synchronize your lights with music, TV, and games for an immersive effect."
+    },
+    {
+      "id": "19",
+      "title": "iRobot Roomba j7+",
+      "description": "Self-emptying robot vacuum that avoids pet waste.",
+      "price": 799,
+      "rating": 4.5,
+      "thumbnail": "https://m.media-amazon.com/images/I/81-488a1JML._AC_SL1500_.jpg",
+      "category": "Smart Home",
+      "long_description": "The Roomba j7+ robot vacuum with Clean Base® Automatic Dirt Disposal is our first robot to introduce PrecisionVision Navigation which recognizes and avoids obstacles like pet waste and charging cords. It empties itself into the Clean Base for up to 60 days, so you can forget about vacuuming for months at a time."
+    },
+    {
+      "id": "20",
+      "title": "Breville Barista Express",
+      "description": "Create great tasting espresso in less than a minute.",
+      "price": 699,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/81RfdzPfr+L._AC_SL1500_.jpg",
+      "category": "Home & Kitchen",
+      "long_description": "The Breville Barista Express allows you to grind the beans right before extraction, and its interchangeable filters and a choice of automatic or manual operation ensure authentic café style results in no time at all. Dose-control grinding, precise espresso extraction, and micro-foam milk texturing are all part of the package."
+    },
+    {
+      "id": "21",
+      "title": "Oculus Quest 2",
+      "description": "All-in-one VR headset for immersive gaming and experiences.",
+      "price": 399,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/61tE7IcuLmL._AC_SL1500_.jpg",
+      "category": "Gaming",
+      "long_description": "Oculus Quest 2 is our most advanced all-in-one VR system yet. Explore an expansive library of awe-inspiring games and immersive experiences with unparalleled freedom. No PC or console required. Get the best of both worlds with the convenience of a standalone headset and the power of PC VR with Oculus Link."
+    },
+    {
+      "id": "22",
+      "title": "Canon EOS R6",
+      "description": "A versatile full-frame mirrorless camera for photographers and filmmakers.",
+      "price": 2499,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/81Tj2tV-j-L._AC_SL1500_.jpg",
+      "category": "Cameras",
+      "long_description": "For photographers and filmmakers who want a camera that can keep up with their creative vision, the Canon EOS R6 is the perfect tool. With its 20.1 MP full-frame CMOS sensor, 4K 60p video, and In-Body Image Stabilizer, it delivers stunning quality and performance. The advanced Dual Pixel CMOS AF II system provides incredible speed and accuracy."
+    },
+    {
+      "id": "23",
+      "title": "LG C1 OLED TV",
+      "description": "Experience breathtaking picture quality with self-lit pixels.",
+      "price": 1799,
+      "rating": 4.9,
+      "thumbnail": "https://m.media-amazon.com/images/I/91pi34PiU+L._AC_SL1500_.jpg",
+      "category": "Electronics",
+      "long_description": "The LG C1 Series OLED TV is a work of art. With self-lit pixels that emit their own light, you get perfect black, intense color, and an infinite contrast ratio. The α9 Gen4 AI Processor 4K analyzes and optimizes content, while Dolby Vision IQ and Dolby Atmos provide a cinematic experience. It's also great for gaming with NVIDIA G-SYNC and FreeSync compatibility."
+    },
+    {
+      "id": "24",
+      "title": "Dyson V15 Detect",
+      "description": "The most powerful, intelligent cordless vacuum.",
+      "price": 699,
+      "rating": 4.7,
+      "thumbnail": "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/leap-platform/products/floorcare/sticks/368340-01/pdp/gallery/368340-01-Pdp-Gallery-L-Laser-Slim-Fluffy.jpg?$responsive$&cropPathE=desktop&fit=stretch,1&wid=1920",
+      "category": "Home & Kitchen",
+      "long_description": "The Dyson V15 Detect is engineered with the power, intelligence, versatility, and run time to deep clean your whole home. A laser reveals microscopic dust on hard floors. A piezo sensor continuously sizes and counts dust particles – automatically increasing suction power when needed. The LCD screen shows what’s been sucked up, displaying real-time scientific proof of a deep clean."
+    },
+    {
+      "id": "25",
+      "title": "Theragun PRO",
+      "description": "Powerful deep muscle treatment, now quieter than ever.",
+      "price": 599,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/71j2z1b1p+L._AC_SL1500_.jpg",
+      "category": "Health & Wellness",
+      "long_description": "The Theragun PRO is the ultimate tool for recovery and pain relief. With a rotating arm, OLED screen, 2 interchangeable batteries, and 5 foam attachments, it delivers a personalized deep muscle treatment. The commercial-grade brushless motor with QuietForce Technology delivers renowned Theragun power while being quieter than ever."
+    },
+    {
+      "id": "26",
+      "title": "Elgato Stream Deck MK.2",
+      "description": "Your personal studio controller for endless creativity.",
+      "price": 149,
+      "rating": 4.9,
+      "thumbnail": "https://m.media-amazon.com/images/I/71g+eA3wS-L._AC_SL1500_.jpg",
+      "category": "Gaming",
+      "long_description": "Stream Deck gives you 15 customizable LCD keys to control your apps and tools. Trigger actions, launch social posts, adjust audio, and much more. Visual feedback confirms your every command. Traditionally this level of control was exclusive to mainstream entertainment broadcasters. Now, it’s at your fingertips."
+    },
+    {
+      "id": "27",
+      "title": "Nanoleaf Shapes - Hexagons",
+      "description": "Modular smart light panels for a personalized lighting experience.",
+      "price": 199,
+      "rating": 4.6,
+      "thumbnail": "https://m.media-amazon.com/images/I/71Xb-iu-vNL._AC_SL1500_.jpg",
+      "category": "Smart Home",
+      "long_description": "Nanoleaf Shapes - Hexagons are modular LED light panels with a combination of smart technology and sleek ultra-thin design. It’s perfect for designing a statement wall, setting up your personal productivity zone, or creating the right ambiance for any occasion. Transform your space with multi-sensory experiences like touch interactions, real-time music sync, screen mirror, and more."
+    },
+    {
+      "id": "28",
+      "title": "SteelSeries Apex Pro TKL",
+      "description": "The world's fastest and most advanced mechanical keyboard.",
+      "price": 179,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/81-lDXnTRbL._AC_SL1500_.jpg",
+      "category": "Computers",
+      "long_description": "The Apex Pro TKL is the biggest leap in mechanical keyboards since the invention of the mechanical switch over 35 years ago. Each key can be adjusted to meet your preferred sensitivity level, whether it’s for gaming, work, or anything else. From the world’s fastest featherlight touches, to deep and deliberate keypresses, the Apex Pro TKL doesn't just adapt to every game, it seamlessly adjusts to you."
+    },
+    {
+      "id": "29",
+      "title": "Herman Miller Aeron Chair",
+      "description": "The benchmark for ergonomic seating since its debut.",
+      "price": 1445,
+      "rating": 4.9,
+      "thumbnail": "https://m.media-amazon.com/images/I/71iR5-h2xNL._AC_SL1500_.jpg",
+      "category": "Furniture",
+      "long_description": "The Aeron Chair is an icon of modern design and ergonomics. It provides total spinal support, thanks to its PostureFit SL back support. The 8Z Pellicle suspension material allows air, body heat, and water vapor to pass through the seat and backrest to help maintain even and comfortable skin temperatures. With its distinctive look, Aeron is the only office chair that people can identify by name."
+    },
+    {
+      "id": "30",
+      "title": "Yeti Tundra 45 Cooler",
+      "description": "A rugged, all-purpose cooler for any adventure.",
+      "price": 299,
+      "rating": 4.9,
+      "thumbnail": "https://m.media-amazon.com/images/I/71s-q-fV83L._AC_SL1500_.jpg",
+      "category": "Outdoor",
+      "long_description": "The YETI Tundra 45 combines versatility with durability. This premium cooler is infused with that legendary YETI toughness — a durable rotomolded construction and up to two inches of PermaFrost™ Insulation. It’s UV-resistant and damn-near indestructible. The Tundra 45 is the perfect size for personal hauls or food for a small crew."
+    },
+    {
+      "id": "31",
+      "title": "Traeger Pro 575 Grill",
+      "description": "Wood-fired flavor, made easy.",
+      "price": 799,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/81s-pl-b+LL._AC_SL1500_.jpg",
+      "category": "Outdoor",
+      "long_description": "The Traeger Pro 575 pellet grill offers 6-in-1 versatility to grill, smoke, bake, roast, braise, and BBQ all on the same grill. The Pro 575 has a D2® direct drive drivetrain, which means it has a variable speed auger and fan for optimal smoke production. WiFIRE® technology lets you monitor and control your grill from anywhere using the Traeger app."
+    },
+    {
+      "id": "32",
+      "title": "Vitamix 5200 Blender",
+      "description": "The classic high-performance blender for home use.",
+      "price": 449,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/71j-9sPa2hL._AC_SL1500_.jpg",
+      "category": "Home & Kitchen",
+      "long_description": "The Vitamix 5200 is the universal tool for family meals and entertaining. The powerful 2.2 HP motor propels blades up to 240 mph to blend the toughest ingredients. With a 64-ounce container, it's ideal for blending medium to large batches. The variable speed control allows you to refine every texture with culinary precision, from the smoothest purées to the heartiest soups."
+    },
+    {
+      "id": "33",
+      "title": "Sonos Arc",
+      "description": "The premium smart soundbar for TV, movies, music, and more.",
+      "price": 899,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/71B9c6eA-NL._AC_SL1500_.jpg",
+      "category": "Audio",
+      "long_description": "Bring all your entertainment to life with the brilliantly realistic sound of Arc, featuring Dolby Atmos. Enjoy control with your TV remote, your voice, the Sonos app, and Apple AirPlay 2. With a slim profile, it can be discreetly mounted or placed on furniture. Eleven high-performance drivers, including custom elliptical woofers and angled side tweeters, produce a rich, detailed soundstage."
+    },
+    {
+      "id": "34",
+      "title": "Samsung Odyssey G9",
+      "description": "A super ultrawide 49-inch gaming monitor.",
+      "price": 1599,
+      "rating": 4.6,
+      "thumbnail": "https://m.media-amazon.com/images/I/61SQz8S+fEL._AC_SL1500_.jpg",
+      "category": "Computers",
+      "long_description": "The 49-inch Odyssey G9 is built to immerse you in the game. Its 1000R curve matches the contours of the human eye for unimaginable realism. QLED, HDR1000, and DQHD resolution come together for spectacular colors with total depth and detail. The glossy white exterior and Infinity Core Lighting Design create a futuristic aesthetic."
+    },
+    {
+      "id": "35",
+      "title": "Razer Viper Ultimate",
+      "description": "A lightweight, wireless gaming mouse with an optical sensor.",
+      "price": 129,
+      "rating": 4.7,
+      "thumbnail": "https://m.media-amazon.com/images/I/51D6a53-V-L._AC_SL1500_.jpg",
+      "category": "Gaming",
+      "long_description": "The Razer Viper Ultimate is designed to win. Built for the most demanding gamers, this wireless mouse features Razer's HyperSpeed Wireless technology for a connection that's 25% faster than any other wireless tech available. The 20K DPI optical sensor ensures that even the finest movement of your mouse is tracked with consistency. At only 74g, it’s one of the lightest wireless gaming mice."
+    },
+    {
+      "id": "36",
+      "title": "The North Face Borealis Backpack",
+      "description": "A versatile and comfortable backpack for any adventure.",
+      "price": 99,
+      "rating": 4.8,
+      "thumbnail": "https://m.media-amazon.com/images/I/91z-5L+Yy+L._AC_SL1500_.jpg",
+      "category": "Bags & Luggage",
+      "long_description": "The classic Borealis backpack is reimagined with more bungee storage options and simplified internal organization. The FlexVent™ suspension system, certified by the American Chiropractic Association, has articulated shoulder straps, a rounded back panel, comfortable stitch lines and soft-touch chemise fabric. A front compartment with internal organization has a padded tablet sleeve, and a large main compartment has a padded laptop sleeve."
     }
   ]
 }

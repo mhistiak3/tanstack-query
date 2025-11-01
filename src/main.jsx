@@ -10,8 +10,9 @@ import { ReactQueryDevtoolsPanel } from '@tanstack/react-query-devtools'
 const queryClient = new QueryClient({
   defaultOptions:{
     queries:{
-      staleTime:1000 * 60 * 5 // 5 minutes  
-    }
+      staleTime: 5000 // 500 ms
+    },
+    
   }
 });
 

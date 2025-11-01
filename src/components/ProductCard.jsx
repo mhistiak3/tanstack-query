@@ -1,7 +1,32 @@
-const ProductCard = ({ product }) => {
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import api from "../utils/api";
+
+const deleteProduct = async ({ queryKey }) => {
+  await api.delete(`/${queryKey[0]}/${queryKey[1]}`);
+};
+
+const ProductCard = ({ product, onProductSelect }) => {
+  const queryClient = useQueryClient();
+  const mutation = useMutation({
+    mutationFn: deleteProduct,
+    onSuccess: () => {
+      // Invalidate and refetch
+      queryClient.invalidateQueries({ queryKey: ["products"] });
+      alert("Product deleted successfully");
+    },
+  });
+
   const { title, description, price, thumbnail, category } = product;
+
+  
   return (
-    <div className="bg-white shadow-md rounded-lg overflow-hidden">
+    <div className="bg-white shadow-md rounded-lg overflow-hidden relative">
+      <button
+        className="absolute top-2 right-2 bg-red-500 text-white px-4 py-2 rounded"
+        onClick={() => mutation.mutate({ queryKey: ["products", product.id] })}
+      >
+        Delete
+      </button>
       <img
         className="w-full h-48 object-cover"
         src={thumbnail}
@@ -17,6 +42,13 @@ const ProductCard = ({ product }) => {
           </span>
         </div>
       </div>
+      <a
+        href="#details"
+        className="w-full block bg-blue-500 text-white p-2 rounded-b-lg text-center"
+        onClick={() => onProductSelect(product.id)}
+      >
+        View Details
+      </a>
     </div>
   );
 };
